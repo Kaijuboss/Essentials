@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Abandoned_Classroom.ma
-//Last modified: Sun, Nov 29, 2026 09:54:06 AM
+//Last modified: Sun, Nov 29, 2026 10:13:36 AM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -13,12 +13,12 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "4E1ECEFC-4205-8317-DC5D-4BA8ABC5E6E2";
+fileInfo "UUID" "62038431-4393-37CE-B84A-BFA1FD8E9DF2";
 createNode transform -s -n "persp";
 	rename -uid "DD412148-49E4-27FD-94FD-45B41DEBF234";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 5.4399746016794177 7.524051347830512 -7.6314456827928545 ;
-	setAttr ".r" -type "double3" 307.66438968350019 2266.999999999839 360.00000000368516 ;
+	setAttr ".t" -type "double3" -3.030431752662917 23.169640250037212 52.936416511874313 ;
+	setAttr ".r" -type "double3" 344.26438967998098 2152.9999999988436 359.99999999996038 ;
 	setAttr ".rp" -type "double3" 8.8817841970012523e-16 0 0 ;
 	setAttr ".rpt" -type "double3" -2.9365609851896902e-15 2.3470411253331152e-17 1.7149743778590153e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
@@ -26,7 +26,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	setAttr -k off ".v" no;
 	setAttr ".pze" yes;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 1.8378505876164952;
+	setAttr ".coi" 63.055008408514354;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
