@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Abandoned_Classroom.ma
-//Last modified: Mon, Nov 30, 2026 05:46:26 PM
+//Last modified: Tue, Dec 01, 2026 12:09:02 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -13,12 +13,12 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "2D8AE43C-430F-6AFF-9FCD-E69F37FD47B1";
+fileInfo "UUID" "ED16C989-441E-9530-C940-88805FD99875";
 createNode transform -s -n "persp";
 	rename -uid "DD412148-49E4-27FD-94FD-45B41DEBF234";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 9.0686425783967213 13.127775972924132 41.344114607777463 ;
-	setAttr ".r" -type "double3" 345.46438967970693 2527.0000000016325 360.00000000031019 ;
+	setAttr ".t" -type "double3" 1.1616540786438465 20.785641707070202 39.039574539166317 ;
+	setAttr ".r" -type "double3" 336.46438967965582 2517.8000000016245 360.00000000030599 ;
 	setAttr ".rp" -type "double3" 8.8817841970012523e-16 0 0 ;
 	setAttr ".rpt" -type "double3" -2.9365609851896902e-15 2.3470411253331152e-17 1.7149743778590153e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
@@ -28967,7 +28967,7 @@ createNode groupId -n "groupId19";
 	rename -uid "C242F6E6-42B6-8B29-EBBC-FAB6049CA1F1";
 	setAttr ".ihi" 0;
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "DD4874D1-464B-2DF4-9BB2-3E9ACCE89E18";
+	rename -uid "9A95C04B-4111-CFA4-F1F7-5A825E3EBDDB";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" 1047.6585491486517 -615.34414127725677 ;
 	setAttr ".tgi[0].vh" -type "double2" 3474.2741472694579 693.92407959399077 ;
