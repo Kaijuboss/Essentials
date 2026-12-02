@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Abandoned_Classroom.ma
-//Last modified: Tue, Dec 01, 2026 07:01:08 PM
+//Last modified: Tue, Dec 01, 2026 07:03:01 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -13,7 +13,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "4D73796F-43C0-178B-0C18-0C986FBE3424";
+fileInfo "UUID" "AECF9A7C-4076-9FED-AD04-50946D34C3A0";
 createNode transform -s -n "persp";
 	rename -uid "DD412148-49E4-27FD-94FD-45B41DEBF234";
 	setAttr ".v" no;
@@ -16756,7 +16756,7 @@ createNode transform -n "areaLight2";
 createNode areaLight -n "areaLightShape2" -p "areaLight2";
 	rename -uid "B7305EC6-4613-932C-CAEE-879FB0CCDDA7";
 	setAttr -k off ".v";
-	setAttr ".in" 100;
+	setAttr ".in" 150;
 createNode transform -n "pCylinder15";
 	rename -uid "49370449-4E97-D201-84EB-53B97DECD07E";
 	setAttr ".t" -type "double3" 3.2167157141982186 2.8356744788418236 -6.3647881700331173 ;
@@ -31269,7 +31269,7 @@ createNode file -n "Globe_1";
 createNode place2dTexture -n "place2dTexture18";
 	rename -uid "3DD94DC2-4C87-5795-2F94-3DBC78F2E5BE";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "8A89CBA8-46C6-B6BC-9861-B1AB7C586C19";
+	rename -uid "929DB166-466F-72D0-D810-339103394474";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" -961.45723345568945 612.32641215125989 ;
 	setAttr ".tgi[0].vh" -type "double2" 1103.8802902727423 1726.6688680740754 ;
